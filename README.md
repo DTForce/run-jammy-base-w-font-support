@@ -32,6 +32,8 @@ If you want to build your own runimage (feel free to fork) or suggest a useful c
 3. Push the image `docker push dtforce/run-jammy-base-ttfonts:0.1.321 && docker push dtforce/run-jammy-base-ttfonts:latest` (or your tag)
 4. Use the image as `runImage` of the `bootBuildImage` Gradle task in your project (see the Basic usage above)
 
+Maintainers releasing a new upstream version of the official image follow [RELEASING.md](RELEASING.md).
+
 ## Closing remarks and troubleshooting
 
 This works in a way that /opt (workspace) where your app would be normally residing is not writable to the app and if you need to 
